@@ -54,7 +54,28 @@ for next := int64(0); ; {
 }
 ```
 
-`barrier.Alert()` stops a consumer that is waiting, and `WaitFor` then returns an error. A sequencer must be used by one producer goroutine only.
+`barrier.Alert()` stops a consumer that is waiting, and `WaitFor` then returns an error.
+
+### Several consumers
+
+Every consumer sees every event. Give each one its own sequence and register all of them, and the producer waits for the slowest. To make one consumer run only after another, pass the earlier consumer's sequence when creating its barrier.
+
+```go
+journal := godisruptor.NewSequence(godisruptor.InitialSequence)
+business := godisruptor.NewSequence(godisruptor.InitialSequence)
+sequencer.AddConsumerSequences(journal, business)
+
+journalBarrier := sequencer.NewBarrier()
+businessBarrier := sequencer.NewBarrier(journal)
+```
+
+`business` never reads an event before `journal` has finished it.
+
+### Limits
+
+- A sequencer must be used by one producer goroutine only.
+- Register at least one consumer sequence before publishing. With none, the producer never waits and overwrites events nobody has read.
+- `PublishEvent` publishes the slot even if the write function panics, so a consumer can see a half-written event.
 
 ## Build
 
