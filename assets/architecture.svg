@@ -1,41 +1,79 @@
-<?xml version="1.0" encoding="utf-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" data-d2-version="v0.8.1-HEAD" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 327"><svg class="d2-269616061 d2-svg" width="1200" height="327" viewBox="-101 -99 1200 327"><rect x="-101" y="-99" width="1200" height="327" rx="0" fill="#FFFFFF" class=" fill-N7" stroke-width="0" /><style type="text/css"><![CDATA[
-.d2-269616061 .text-bold {
-	font-family: "d2-269616061-font-bold";
-}
-@font-face {
-	font-family: d2-269616061-font-bold;
-	src: url("data:application/font-woff;base64,d09GRgABAAAAAAr0AAoAAAAAERwAAguFAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAAA9AAAAGAAAABgXxHXrmNtYXAAAAFUAAAAcgAAAJACBwLMZ2x5ZgAAAcgAAATkAAAGPKtEnuloZWFkAAAGrAAAADYAAAA2G38e1GhoZWEAAAbkAAAAJAAAACQKfwXTaG10eAAABwgAAABQAAAAUCWhA19sb2NhAAAHWAAAACoAAAAqEToQCG1heHAAAAeEAAAAIAAAACAALAD3bmFtZQAAB6QAAAMvAAAIKgjwVkFwb3N0AAAK1AAAACAAAAAg/9EAMgADAioCvAAFAAACigJYAAAASwKKAlgAAAFeADIBKQAAAgsHAwMEAwICBGAAAvcAAAADAAAAAAAAAABBREJPACAAIP//Au7/BgAAA9gBESAAAZ8AAAAAAfAClAAAACAAA3icZMzNDQFRGEDR88z4H4xEAXrRgCjBRmYhEqIDZRAJHVCAWlTyibewkbu7i4OkkFApnTBTK5TmFpZWNho7B8cIfnetsbX/3njHK57xiHvc4hqXOGfvv6SV5baOrp6+gaHKyNhEbcoHAAD//wMALlAaxAAAeJxclMtPG1cbxt9zbMYKOMDYnhlfGF/m4BmPwQbPeMYx4AwGm9tnEgwKId/HJR+K1FSQ0CbQkqpRF5W6SIm6cCqlXbSbZlGpXURVF43EHxClO6p2FTVdZ4Miq6pUZ1zN2Lk0m/Pa0uh53+f3PudABywA4E18BxxwAnrAAwyASsfouCpJxJVTcznCOXISol0L2GPe+0aSnbLsTEbvRj7Y2EDz6/jO8+3/zW9u/rkxOmp+9dMD8za6/gAAQbpZx8P4LoQAOgRR1LK6rios5xJFIlAU42NVRc9xFFpbvLV07vaicSl2JpAjg7MDyzMJw39m0V35/Mr2F1VVWOd4ZX3i0jv9gdWLgGEeAA/jA3CDz5pUVViW8VEUIQytKlpWJGT+ycze1NRuuTqzPz5WwgfS6tnK5tBjtHhZTQJAW2MJH0A3cK9puLxEslX0lszT8rWSod25d7NaGSkURir4IL5yZmaNM/9++hRdzAwPi5ZWsVnHLD4EH0RspxJxEVplXLZdezRJ0bUsEVwMy6JybJJ3uq/XnHxJGFsZGttYEfXlQdmXcMeiGj78rhLkT79bOXfD2J+qfJJ65OkGi2V/s44OUQOCb7IkwiuSFAqUd4oz75XS031lEtUMY9if9o7El92FvcWl3UKY2+ArxfF5pudiNNTiIDXrqIEPwQtRAE54KSxpKk0kQlE5Rc9pYrvNs9Wd0Y2sfCpA1fY7ncEp7Jc83gEf0Yfcn96o7p3u81e+fT6ZCZJ9X+CRp3tyerYM2J79D9QAP0T+Nb2FxhVjWVXJcRTlULNWFxSZvjYxuT06vTbkxOZvnVMZTc+I61/+IA0Kuvv07mJ11zC2St74CV2NXQiG0YisDVleEPgB0C5+aFWVJlruhZdW4BhGZQj934mJ/oXJSLY3dDLoDoUvXEA3r3SEtOWsm9ru6IiJ4evmxwAOEJop7EINGIJRmLPJiFrWAqFl9XbRVYVTGdIOnyBZgFRVsf86rIW3oXlbv4kg2p88G1k/Ne0NRf1BeWRdG4z9eNZ1IruS4yMeQV5Y/X/pwzleknhekmRlXIqrgZg7VDgKnhocSzhPJiIhpdfpKQ2MnU24t7oEX36uv7OH9XpGJ9VqGj1MypKcSMhJs9Yf4HodDn+gjweAZhNyAPAYH2ERPADgAi/cspkVARw8akDMYqZyaouYfTI0oa2VuF7W4n6nMzKV0Yre2Fxm4T81Phofto4hdDweSQ0khMzWmvkziumJYfN+u7R6YEAN8L3e44U61ZKNzivV2Rof7Uv40bERTr0QCnDmfSun/c26vY+eN16TV9erTRuxxk6ptGMYV0ulq0YqnU6lU6l2/gu7S4t7hffnx4sV6xq0/aPPUAM8r8/WTkxrslBFZPo6/ScDvX0FHzo+r2Q6Oj5yOmXFfAIImGYdfY0aINkZkXJWmq11i1Iaa9lXYoyP5cKY8VFHmbfECcGIxMJ8OhgeTbx9Ln8+MhHMBvN5MVqQL7vFyGogxHlp1tvp7s/L5WXJv+JjJX+gu4vk05NrrayPNevoL3RsMeUEUaNVuvUI0O1r+2t1thaO9olsbb/LEZlzb62hrPm7Jgd5NGP2luODLe/wCzoGh+2dLtbQsdkLqPk9zsMSPoIuANp+Eaww+Kh4Oh2Pp9M4nyQkmSQkCf8AAAD//wMAvdM/kwABAAAAAguFwVBEm18PPPUAAQPoAAAAANhdoIQAAAAA3WYvNv43/sQIbQPxAAEAAwACAAAAAAAAAAEAAAPY/u8AAAiY/jf+NwhtAAEAAAAAAAAAAAAAAAAAAAAUArIAUADIAAACRgAuAlQATQJlAE0CPQBBAdMAJAI9ACcCBgAkAVUAGAIWACIBFAA3A1kAQQI8AEECKwAkAY4AQQG7ABUCOAA8ARQAQQAA/60AAAAsACwAWAB6AKAA0gD+ATABZAGKAfIB/gIwAlICfgKeAtoC/AMIAx4AAAABAAAAFACQAAwAYwAHAAEAAAAAAAAAAAAAAAAABAADeJyclM9uG2UUxX9ObNMKwQJFVbqJvgWLIrVjUyVV26wmpFZGRHHwuCAkhDS2J7bl8czIM3YanoA1b8FbdMVD8ByINbrX165dEAUrinVm5v4537nnfsABf7JPpXof+K2eGq5wVL82vMe9+oXhfVr1PcNVHtV+N1xjUFsYrvN5rWP4I95WfzF8j+Pqj4bvc1htGf6Yp9UDw5/sO/4w/CnHvF3iCjznZ8MVDskN73HAD4b3eYDVrFR5QNNwjc84MlznCOgypiRhTMoQxw1jhsyZEVMQEjNjzA0xAxwBPgmlvk2JFDmG//g2IqRkRqQVR5Q4EkISIgpGVvEnzcq41o7SZ6ZIuvmUjIjoacaEiBRHxpCMlJiJ1ikpyXlJgwYFfeWbU1LgUTAmwSNjxpAGbVpc0mXEmAJHSysJs5CMG0puibS/swhRpk9MSmGs5qQMlKdTfrFmB1ziaJNr7Gbly60Kj3F8q9nCTWIcX+Lpv9tgtt13xSZioXqKhj0S5XmrExyp4tLX5xvFJS9xO+mzzeTDGg2Uncx6TI+5zl/mJ3nCJMW5Q3xCdVDoHuI40+eAUBX5joAuF7R5TVeffTp08LmiS8ArzW3TwfEVba4414xA8fJbSx1zxfc4vibQGKkdmz6iuTy9ITd3C3dxhpxjSq5bIDOW84vz450mLDuUbbmjUFf0dY8kUvZAVJE9ixiaK3J1xVS1XHmjMP0G5gj5Wups332XbVjY7q22+I5Md9gxN04yuSWjD03Ve88zt/rnETEgo6cRfTKmNCi507NdEzEnwXGuPr7QLSnx1znS505dEjNVBgGp1pmR629kvgmNe3/L987uEtm8qe7oZH2qXbpI5XRjRq9VvdW30FSONybQsKlmliMTlsrLk4r3Jdrb4h+q+wu93TKecEZGwuBvN8BTPJocc8IpI+0glVMWdjs09YZo8oJTPf2EWKPkvnyjOkmFEzyeccIJL3j2no4rJs64uDWXzd4+55zR5vQ/nWIZ3+aMV+t3/971V2Xa1LM4nqyfnu88xUf/w61f8HjrvuzoLSCbs7Bq77biioipcHGHm1q4h3h/AQAA//8DAPS3T1EAAAMAAAAAAAD/zgAyAAAAAAAAAAAAAAAAAAAAAAAAAAA=");
-}
-.d2-269616061 .text-italic {
-	font-family: "d2-269616061-font-italic";
-}
-@font-face {
-	font-family: d2-269616061-font-italic;
-	src: url("data:application/font-woff;base64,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");
-}]]></style><style type="text/css"><![CDATA[.shape {
-  shape-rendering: geometricPrecision;
-  stroke-linejoin: round;
-}
-.connection {
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.blend {
-  mix-blend-mode: multiply;
-  opacity: 0.5;
-}
-
-		.d2-269616061 .fill-N1{fill:#0A0F25;}
-		.d2-269616061 .fill-N2{fill:#676C7E;}
-		.d2-269616061 .fill-N5{fill:#DEE1EB;}
-		.d2-269616061 .fill-N7{fill:#FFFFFF;}
-		.d2-269616061 .fill-B1{fill:#0D32B2;}
-		.d2-269616061 .fill-B2{fill:#0D32B2;}
-		.d2-269616061 .fill-B6{fill:#F7F8FE;}
-		.d2-269616061 .stroke-B1{stroke:#0D32B2;}
-		.d2-269616061 .stroke-B2{stroke:#0D32B2;}.appendix text.text{fill:#0A0F25}.md{--color-fg-default:#0A0F25;--color-fg-muted:#676C7E;--color-fg-subtle:#9499AB;--color-canvas-default:#FFFFFF;--color-canvas-subtle:#EEF1F8;--color-border-default:#0D32B2;--color-border-muted:#0D32B2;--color-neutral-muted:#EEF1F8;--color-accent-fg:#0D32B2;--color-accent-emphasis:#0D32B2;--color-attention-subtle:#676C7E;--color-danger-fg:red;}.light-code{display: block}.dark-code{display: none}]]></style><g class="cHJvZHVjZXI="><g class="shape" ><rect x="0" y="19" width="110" height="66" stroke="#0D32B2" fill="#F7F8FE" class=" stroke-B1 fill-B6" style="stroke-width:2;" /></g><text x="55" y="57.5" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Producer</text></g><g class="cmluZw=="><g class="shape" ><path d="M 442 61 H 570 C 594 61 594 91 594 94 C 594 97 594 127 570 127 H 442 C 418 127 418 97 418 94 C 418 91 418 61 442 61 Z" stroke="#0D32B2" fill="#DEE1EB" class=" stroke-B1 fill-N5" style="stroke-width:2;" /><path d="M 570 61 C 546 61 546 91 546 94 C 546 97 546 127 570 127" stroke="#0D32B2" fill="#DEE1EB" class=" stroke-B1 fill-N5" style="stroke-width:2;" /></g><text x="494" y="99.5" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Ring buffer</text></g><g class="Y29uc3VtZXI="><g class="shape" ><rect x="880" y="19" width="118" height="66" stroke="#0D32B2" fill="#F7F8FE" class=" stroke-B1 fill-B6" style="stroke-width:2;" /></g><text x="939" y="57.5" fill="#0A0F25" class="text-bold fill-N1" style="text-anchor:middle;font-size:16px">Consumer</text></g><g class="KHByb2R1Y2VyIC0mZ3Q7IHJpbmcpWzBd"><marker id="mk-d2-269616061-3488378134" markerWidth="10" markerHeight="12" refX="7" refY="6" viewBox="0 0 10 12" orient="auto" markerUnits="userSpaceOnUse"> <polygon points="0,0 10,6 0,12" fill="#0D32B2" class="connection fill-B1" stroke-width="2" /> </marker><path d="M 111.96067 63.39468 C 233.199997 87.800003 294.799988 94 414 94" stroke="#0D32B2" fill="none" class="connection stroke-B1" style="stroke-width:2;" marker-end="url(#mk-d2-269616061-3488378134)" mask="url(#d2-269616061)" /><text x="262.5" y="96" fill="#676C7E" class="text-italic fill-N2" style="text-anchor:middle;font-size:16px">write + publish</text></g><g class="KHJpbmcgLSZndDsgY29uc3VtZXIpWzBd"><path d="M 596 94 C 708.400024 94 765.599976 88 876.085221 64.821282" stroke="#0D32B2" fill="none" class="connection stroke-B1" style="stroke-width:2;" marker-end="url(#mk-d2-269616061-3488378134)" mask="url(#d2-269616061)" /><text x="738.5" y="96" fill="#676C7E" class="text-italic fill-N2" style="text-anchor:middle;font-size:16px">wait + read</text></g><g class="KGNvbnN1bWVyIC0mZ3Q7IHByb2R1Y2VyKVswXQ=="><marker id="mk-d2-269616061-2177206569" markerWidth="10" markerHeight="12" refX="7" refY="6" viewBox="0 0 10 12" orient="auto" markerUnits="userSpaceOnUse"> <polygon points="0,0 10,6 0,12" fill="#0D32B2" class="connection fill-B2" stroke-width="2" /> </marker><path d="M 878.04261 40.089359 C 765.599976 16.5 690.799988 10.5 621.5 10.5 C 552.200012 10.5 233.199997 16.700001 113.92134 40.710639" stroke="#0D32B2" fill="none" class="connection stroke-B2" style="stroke-width:2;stroke-dasharray:8.000000,7.892511;" marker-end="url(#mk-d2-269616061-2177206569)" mask="url(#d2-269616061)" /><text x="495.5" y="17" fill="#676C7E" class="text-italic fill-N2" style="text-anchor:middle;font-size:16px">reports how far it has read</text></g><mask id="d2-269616061" maskUnits="userSpaceOnUse" x="-101" y="-99" width="1200" height="327">
-<rect x="-101" y="-99" width="1200" height="327" fill="white"></rect>
-<rect x="213" y="80" width="99" height="21" fill="black"></rect>
-<rect x="700" y="80" width="77" height="21" fill="black"></rect>
-<rect x="407" y="1" width="177" height="21" fill="black"></rect>
-</mask></svg></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+<style>.b{font:700 19px Georgia,"Times New Roman",serif;fill:#111}.g{font:italic 19px Georgia,"Times New Roman",serif;fill:#333}.s{font:italic 14px Georgia,"Times New Roman",serif;fill:#444}.n{font:700 14px Georgia,"Times New Roman",serif;fill:#fff}.l{font:italic 15px Georgia,"Times New Roman",serif;fill:#111;stroke:#fff;stroke-width:3.5px;paint-order:stroke}</style>
+<rect width="960" height="530" fill="#0d0d0d"/>
+<rect x="40" y="40" width="880" height="130" fill="#f4f6f2"/>
+<text transform="translate(62,105) rotate(-90)" text-anchor="middle" class="g">Producer</text>
+<rect x="40" y="200" width="880" height="130" fill="#f1f6f7"/>
+<text transform="translate(62,265) rotate(-90)" text-anchor="middle" class="g">State</text>
+<rect x="40" y="360" width="880" height="130" fill="#f6f3f1"/>
+<text transform="translate(62,425) rotate(-90)" text-anchor="middle" class="g">Consumer</text>
+<rect x="114" y="78" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="110" y="74" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="205" y="104" text-anchor="middle" class="b">Next()</text>
+<text x="205" y="124" text-anchor="middle" class="s">claim a slot</text>
+<rect x="106" y="66" width="26" height="26" fill="#111"/>
+<text x="119" y="85" text-anchor="middle" class="n">1</text>
+<rect x="389" y="78" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="385" y="74" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="480" y="104" text-anchor="middle" class="b">Write</text>
+<text x="480" y="124" text-anchor="middle" class="s">fill the event</text>
+<rect x="381" y="66" width="26" height="26" fill="#111"/>
+<text x="394" y="85" text-anchor="middle" class="n">2</text>
+<rect x="664" y="78" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="660" y="74" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="755" y="104" text-anchor="middle" class="b">Publish</text>
+<text x="755" y="124" text-anchor="middle" class="s">move the cursor</text>
+<rect x="656" y="66" width="26" height="26" fill="#111"/>
+<text x="669" y="85" text-anchor="middle" class="n">3</text>
+<rect x="114" y="238" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="110" y="234" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="205" y="264" text-anchor="middle" class="b">Read position</text>
+<text x="205" y="284" text-anchor="middle" class="s">consumer sequence</text>
+<rect x="389" y="238" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="385" y="234" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="480" y="264" text-anchor="middle" class="b">Ring buffer</text>
+<text x="480" y="284" text-anchor="middle" class="s">preallocated slots</text>
+<rect x="664" y="238" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="660" y="234" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="755" y="264" text-anchor="middle" class="b">Write position</text>
+<text x="755" y="284" text-anchor="middle" class="s">cursor</text>
+<rect x="664" y="398" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="660" y="394" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="755" y="424" text-anchor="middle" class="b">WaitFor</text>
+<text x="755" y="444" text-anchor="middle" class="s">sequence barrier</text>
+<rect x="656" y="386" width="26" height="26" fill="#111"/>
+<text x="669" y="405" text-anchor="middle" class="n">4</text>
+<rect x="389" y="398" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="385" y="394" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="480" y="424" text-anchor="middle" class="b">Read</text>
+<text x="480" y="444" text-anchor="middle" class="s">ring.Get</text>
+<rect x="381" y="386" width="26" height="26" fill="#111"/>
+<text x="394" y="405" text-anchor="middle" class="n">5</text>
+<rect x="114" y="398" width="190" height="64" fill="#000" opacity=".35"/>
+<rect x="110" y="394" width="190" height="64" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="205" y="424" text-anchor="middle" class="b">Store</text>
+<text x="205" y="444" text-anchor="middle" class="s">update sequence</text>
+<rect x="106" y="386" width="26" height="26" fill="#111"/>
+<text x="119" y="405" text-anchor="middle" class="n">6</text>
+<line x1="300" y1="106" x2="385" y2="106" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="342" y="98" text-anchor="middle" class="l">slot</text>
+<line x1="575" y1="106" x2="660" y2="106" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="617" y="98" text-anchor="middle" class="l">event</text>
+<line x1="660" y1="426" x2="575" y2="426" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="617" y="418" text-anchor="middle" class="l">ready</text>
+<line x1="385" y1="426" x2="300" y2="426" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="342" y="418" text-anchor="middle" class="l">done</text>
+<line x1="205" y1="234" x2="205" y2="138" stroke="#111" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="217" y="164" class="l">check before reuse</text>
+<line x1="480" y1="138" x2="480" y2="234" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="492" y="164" class="l">write</text>
+<line x1="755" y1="138" x2="755" y2="234" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="767" y="164" class="l">publish</text>
+<line x1="755" y1="298" x2="755" y2="394" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="767" y="324" class="l">wait for</text>
+<line x1="480" y1="298" x2="480" y2="394" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="492" y="324" class="l">read</text>
+<line x1="205" y1="394" x2="205" y2="298" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
+<text x="217" y="324" class="l">store</text>
+</svg>
