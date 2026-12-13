@@ -1,6 +1,8 @@
 # godisruptor
 
-A Go implementation of the [LMAX Disruptor](https://lmax-exchange.github.io/disruptor/). A producer hands events to a consumer through a preallocated ring buffer. This version is single producer, single consumer (SPSC).
+A single-producer port of the [LMAX Disruptor](https://lmax-exchange.github.io/disruptor/) core: ring buffer, sequencer, sequence barriers and wait strategies. One producer hands events to one or more consumers through a preallocated ring buffer, optionally in dependency chains.
+
+**Status:** single producer only. Multi-producer, event processors and the DSL are not implemented yet.
 
 <p align="center"><img src="assets/architecture.svg" width="600" alt="Architecture"></p>
 
